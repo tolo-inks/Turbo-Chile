@@ -70,13 +70,13 @@ Cada uno tiene su propio motor, manejo y maña:
 
 En el Camino de campo se cruzan vacas y otros animales. Tranqui: ninguno sale herido.
 
-## Agregarlo al celular
+## Instalarlo como app
 
-Abre el [enlace del juego](https://tolo-inks.github.io/Turbo-Chile/) y elige **Agregar a pantalla de inicio**. Queda con su ícono, como una app, y en iPhone es la forma de jugar en pantalla completa. Tus récords se guardan en tu propio aparato.
+Abre el [enlace del juego](https://tolo-inks.github.io/Turbo-Chile/) y toca **Instalar como app**. En iPhone: ábrelo en Safari, toca **Compartir** y elige **Agregar a inicio**. Queda con su ícono, se abre en pantalla completa y funciona sin conexión. Tus récords se guardan en tu propio aparato.
 
 ## Cómo está hecho
 
-Todo el juego está hecho con código: los vehículos, las pistas, la música y los sonidos. Usa [three.js](https://threejs.org) para el 3D y necesita conexión a internet.
+Todo el juego está hecho con código: los vehículos, las pistas, la música y los sonidos. Usa [three.js](https://threejs.org) para el 3D. Después de abrirlo la primera vez, funciona sin conexión.
 
 ## Derechos
 
