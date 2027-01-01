@@ -1,0 +1,14 @@
+Turbo Chile
+© 2026–2027 By ToloInks. Todos los derechos reservados.
+
+Puedes jugar Turbo Chile gratis en su sitio oficial:
+https://tolo-inks.github.io/Turbo-Chile/
+
+Sin autorización previa y por escrito de ToloInks no se permite copiar,
+modificar, redistribuir, publicar en otro sitio ni usar con fines comerciales
+el código, los modelos, las pistas, la música o cualquier otra parte del juego,
+salvo lo que permitan la ley o los Términos de servicio de GitHub.
+
+Este aviso no cubre los componentes de terceros, que conservan sus propias
+licencias: la biblioteca three.js (licencia MIT) y las tipografías Racing Sans
+One y Saira Condensed (SIL Open Font License).
