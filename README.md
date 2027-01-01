@@ -37,6 +37,7 @@ Juego de carreras arcade en 3D ambientado en Chile. Largas último y tienes que 
 | Frenar y derrapar | Botón **Freno** | ↓ o S |
 | Cambiar marcha (caja manual) | Botones − y + | Z y X |
 | Cámara, pausa y sonido | Botones en pantalla | C, P y M |
+| Pantalla completa | Botón **Pantalla completa** | F |
 | Reiniciar la carrera | — | R |
 
 Con el teléfono de lado se ve más pista. También se puede jugar con mando.
@@ -71,7 +72,7 @@ En el Camino de campo se cruzan vacas y otros animales. Tranqui: ninguno sale he
 
 ## Agregarlo al celular
 
-Abre el [enlace del juego](https://tolo-inks.github.io/Turbo-Chile/) y elige **Agregar a pantalla de inicio**. Queda con su ícono, como una app. Tus récords se guardan en tu propio aparato.
+Abre el [enlace del juego](https://tolo-inks.github.io/Turbo-Chile/) y elige **Agregar a pantalla de inicio**. Queda con su ícono, como una app, y en iPhone es la forma de jugar en pantalla completa. Tus récords se guardan en tu propio aparato.
 
 ## Cómo está hecho
 

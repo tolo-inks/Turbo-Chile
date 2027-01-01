@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://tolo-inks.github.io/Turbo-Chile/">
 <meta property="og:title" content="Turbo Chile: juego de carreras">
 <meta property="og:description" content="Corre por Chile con La Micro, El Salazar, La Poli y más. Gratis, en el celular o el computador.">
-<meta property="og:image" content="https://tolo-inks.github.io/Turbo-Chile/compartir.jpg?v=26">
+<meta property="og:image" content="https://tolo-inks.github.io/Turbo-Chile/compartir.jpg?v=27">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,9 +27,9 @@
 <meta name="apple-mobile-web-app-title" content="Turbo Chile">
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&family=Saira+Condensed:wght@500;700&display=swap">
-<link rel="icon" type="image/png" href="icono.png?v=26">
-<link rel="apple-touch-icon" href="icono.png?v=26">
-<link rel="stylesheet" href="estilo.css?v=26">
+<link rel="icon" type="image/png" href="icono.png?v=27">
+<link rel="apple-touch-icon" href="icono.png?v=27">
+<link rel="stylesheet" href="estilo.css?v=27">
 </head>
 <body class="menu">
 <canvas id="vista" tabindex="0" aria-label="Pista de carreras"></canvas>
@@ -51,7 +51,7 @@
 <div id="barra">
   <button id="bCam" title="Cambiar cámara (C)">Cámara</button>
   <button id="bSon" title="Sonido (M)">Sonido: sí</button>
-  <button id="bPan" title="Pantalla completa" hidden>Pantalla completa</button>
+  <button id="bPan" title="Pantalla completa (F)" hidden>Pantalla completa</button>
   <button id="bPau" title="Pausa (P)">Pausa</button>
 </div>
 <div id="enPausa" hidden><button id="bSeg" class="ir">Seguir</button><button id="bSal" class="sec">Salir al inicio</button></div>
@@ -59,7 +59,9 @@
 <div id="remate" role="status" hidden><div id="papel" aria-hidden="true"></div><div class="cinta"><b id="rPos"></b><div><p id="rTxt"></p><strong id="rNom"></strong></div></div></div>
 
 <main id="inicio" class="panel">
-  <h1><img src="logo.svg?v=26" alt="Turbo Chile, by ToloInks" width="1290" height="840"></h1>
+  <h1><img src="logo.svg?v=27" alt="Turbo Chile, by ToloInks" width="1290" height="840"></h1>
+  <button id="bPanM" type="button" hidden>Pantalla completa</button>
+  <p id="ayudaPan" role="status" hidden>En iPhone: toca Compartir y elige «Agregar a inicio». Desde ese ícono el juego se abre en pantalla completa.</p>
   <p class="bajada">Largas último. Pasa a 15 rivales antes de que se acabe el tiempo. Pisa las franjas celestes para usar el turbo y esquiva los baches.</p>
   <label class="nom" for="nombre">Tu nombre<input id="nombre" type="text" maxlength="16" placeholder="Jugador" autocomplete="nickname" spellcheck="false"></label>
   <fieldset id="oPista"><legend>Pista</legend><div id="pistas"></div></fieldset>
@@ -78,12 +80,12 @@
   <p id="record"></p>
   <ol id="mRec" class="tabla" aria-labelledby="record"></ol>
   <p id="mCopa"></p>
-  <p class="toques">Pasa a los 15 rivales antes de que se acabe el tiempo. El auto acelera solo. Apoya el pulgar en ◀ ▶ y deslízalo para girar; frena en la curva para derrapar. Con el teléfono de lado ves más pista. Versión 26.</p>
+  <p class="toques">Pasa a los 15 rivales antes de que se acabe el tiempo. El auto acelera solo. Apoya el pulgar en ◀ ▶ y deslízalo para girar; frena en la curva para derrapar. Con el teléfono de lado ves más pista. Versión 27.</p>
   <dl class="teclas">
     <div><dt>↑ ↓ ← →</dt><dd>acelerar, frenar, girar (o WASD)</dd></div>
     <div><dt>Freno en curva</dt><dd>derrapa; contravolantea para salir</dd></div>
     <div><dt>X / Z</dt><dd>subir y bajar marcha</dd></div>
-    <div><dt>C, P, M, R</dt><dd>cámara, pausa, sonido, reiniciar</dd></div>
+    <div><dt>C, P, M, R, F</dt><dd>cámara, pausa, sonido, reiniciar, pantalla completa</dd></div>
   </dl>
   <p style="margin:8px 0 0;font-size:15px">© 2026–2027 By ToloInks. Todos los derechos reservados.</p>
 </main>
@@ -94,6 +96,6 @@
   <button id="bNueva" class="sec" hidden>Empezar el campeonato de nuevo</button>
 </section>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="turbo-chile.js?v=26"></script>
+<script src="turbo-chile.js?v=27"></script>
 </body>
 </html>
